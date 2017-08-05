@@ -30,7 +30,7 @@ Now you must export your public key:
 
 `gpg --output yourname.pub --armor --export yourfingerprint`
 
-This will export your public key to a file. This file must be sent to all other master key holders, and they will send you theirs.
+This will export your public key to a file. This file must be sent to all other master key holders, and they will send you theirs. Please send your fingerprint to the other key holders as well, it will make it easier for them to sign your key.
 
 # Import the other persons keys
 `gpg --import otherperson.pub`
